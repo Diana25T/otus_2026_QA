@@ -12,3 +12,4 @@ class Square(Figure):
 
     def get_area(self):
         return self.side ** 2
+

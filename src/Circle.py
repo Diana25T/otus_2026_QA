@@ -16,4 +16,3 @@ class Circle(Figure):
     def get_area(self):
         return math.pi * self.radius ** 2
 
-

@@ -18,3 +18,4 @@ class Triangle(Figure):
     def get_area(self):
         s = self.get_perimeter() / 2
         return math.sqrt(s * (s - self.a) * (s - self.b) * (s - self.c))
+

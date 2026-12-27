@@ -18,3 +18,4 @@ class Figure:
         if not isinstance(figure, Figure):
             raise ValueError("Аргумент должен быть геометрической фигурой")
         return self.get_area() + figure.get_area()
+
