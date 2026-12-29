@@ -1,10 +1,14 @@
-class Figure:
+from abc import ABC, abstractmethod
 
+
+class Figure(ABC):
+    @abstractmethod
     def get_area(self):
-        raise NotImplementedError
+        pass
 
+    @abstractmethod
     def get_perimeter(self):
-        raise NotImplementedError
+        pass
 
     @property
     def area(self):
@@ -18,4 +22,3 @@ class Figure:
         if not isinstance(figure, Figure):
             raise ValueError("Аргумент должен быть геометрической фигурой")
         return self.get_area() + figure.get_area()
-
